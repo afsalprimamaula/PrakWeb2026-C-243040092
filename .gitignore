@@ -16,6 +16,8 @@ dist/
 **/dist/
 dist-ssr
 *.local
+.next/
+**/.next/
 
 # Editor directories and files
 .vscode/*

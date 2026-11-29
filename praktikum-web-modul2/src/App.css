@@ -1,8 +1,3 @@
-/* ========================================================
-   App.css - Desain Modern, Profesional, & Elegan Modul 2
-   Laboratorium Informatika - Praktikum Web: React Lanjutan
-   ======================================================== */
-
 .halaman-wrapper {
   min-height: 100vh;
   display: flex;
@@ -107,6 +102,7 @@
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
@@ -450,7 +446,7 @@
   transition: all 0.2s ease;
 }
 
-.checkbox-wrapper input:checked ~ .custom-checkbox {
+.checkbox-wrapper input:checked~.custom-checkbox {
   background-color: #192748;
   border-color: #192748;
   color: #ffffff;
@@ -778,6 +774,7 @@
     opacity: 0;
     transform: translateY(4px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);

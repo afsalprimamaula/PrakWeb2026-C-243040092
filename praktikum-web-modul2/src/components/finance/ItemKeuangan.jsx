@@ -1,5 +1,3 @@
-// src/components/finance/ItemKeuangan.jsx
-// Komponen 2 Tugas 3: Item Transaksi dengan Visual Berwarna Dinamis & Badge
 function ItemKeuangan({ transaksi, onHapus }) {
   const isPemasukan = transaksi.jenis === 'pemasukan';
 

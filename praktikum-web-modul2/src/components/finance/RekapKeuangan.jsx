@@ -1,5 +1,3 @@
-// src/components/finance/RekapKeuangan.jsx
-// Komponen Induk Tugas 3: Aplikasi Catatan Keuangan Mini
 import { useState, useEffect } from 'react';
 import Kartu from '../ui/Kartu';
 import FormKeuangan from './FormKeuangan';

@@ -1,5 +1,3 @@
-// src/components/finance/FormKeuangan.jsx
-// Komponen 1 Tugas 3: Formulir Terkendali Tambah Transaksi Keuangan
 import { useState } from 'react';
 
 function FormKeuangan({ onTambahTransaksi }) {

@@ -1,5 +1,3 @@
-// src/components/todo/FormTugas.jsx
-// Sesuai Langkah 4 Modul 2 Praktikum Web: Formulir Terkendali (Controlled Form)
 import { useState } from 'react';
 
 function FormTugas({ onTambah }) {

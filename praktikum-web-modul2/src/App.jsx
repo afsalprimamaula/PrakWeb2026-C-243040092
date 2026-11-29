@@ -1,6 +1,4 @@
-// src/App.jsx
-// Sesuai Modul 2 Praktikum Web: React Lanjutan
-// Dilengkapi Latihan Mandiri (Tugas 1 & 2) serta Tugas Terstruktur (Tugas 3)
+
 import { useState, useEffect } from 'react';
 import './App.css';
 import Kartu from './components/ui/Kartu';

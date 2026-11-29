@@ -1,6 +1,3 @@
-// src/components/ui/Kartu.jsx
-// Komponen pembungkus serbaguna (Card UI component)
-
 function Kartu({ judul, subjudul, icon, badge, watermark, children, className = '' }) {
   return (
     <section className={`kartu ${className}`}>
