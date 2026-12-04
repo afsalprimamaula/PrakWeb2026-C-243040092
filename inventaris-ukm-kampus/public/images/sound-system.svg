@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <rect width="160" height="160" rx="16" fill="#EDF3FC"/>
+  <ellipse cx="80" cy="128" rx="54" ry="7" fill="#CBD5E1" opacity="0.55"/>
+  <!-- Left Satellite Speaker -->
+  <rect x="22" y="74" width="26" height="44" rx="5" fill="#334155"/>
+  <circle cx="35" cy="88" r="7" fill="#0F172A" stroke="#64748B" stroke-width="1.5"/>
+  <circle cx="35" cy="105" r="4" fill="#0F172A"/>
+  <!-- Right Satellite Speaker -->
+  <rect x="112" y="74" width="26" height="44" rx="5" fill="#334155"/>
+  <circle cx="125" cy="88" r="7" fill="#0F172A" stroke="#64748B" stroke-width="1.5"/>
+  <circle cx="125" cy="105" r="4" fill="#0F172A"/>
+  <!-- Main Subwoofer / Portable PA -->
+  <rect x="52" y="40" width="56" height="82" rx="8" fill="#1E293B" stroke="#0F172A" stroke-width="2"/>
+  <rect x="64" y="34" width="32" height="6" rx="3" fill="#475569"/>
+  <!-- Tweeter -->
+  <circle cx="80" cy="58" r="8" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="80" cy="58" r="3" fill="#64748B"/>
+  <!-- Woofer 15 inch -->
+  <circle cx="80" cy="92" r="20" fill="#0F172A" stroke="#475569" stroke-width="2"/>
+  <circle cx="80" cy="92" r="14" fill="#1E293B"/>
+  <circle cx="80" cy="92" r="6" fill="#334155"/>
+  <circle cx="96" cy="50" r="2.5" fill="#F59E0B"/>
+</svg>

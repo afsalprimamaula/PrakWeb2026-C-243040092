@@ -1,0 +1,21 @@
+/* app/globals.css */
+@import "tailwindcss";
+
+body {
+  background-color: #F3F7FD;
+  color: #0F1E3D;
+}
+
+@media print {
+  aside,
+  nav,
+  header,
+  .no-print {
+    display: none !important;
+  }
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+}

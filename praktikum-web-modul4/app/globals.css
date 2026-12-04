@@ -1,0 +1,7 @@
+/* app/globals.css */
+@import "tailwindcss";
+
+body {
+  background-color: #FAF8F5;
+  color: #1c1917;
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <rect width="160" height="160" rx="16" fill="#EDF3FC"/>
+  <ellipse cx="80" cy="126" rx="52" ry="7" fill="#CBD5E1" opacity="0.55"/>
+  <!-- Tent Back / Rainfly Orange -->
+  <path d="M80 34C54 44 30 78 24 116H136C130 78 106 44 80 34Z" fill="#F97316"/>
+  <!-- Tent Main Blue Body -->
+  <path d="M80 42C60 52 40 82 34 116H126C120 82 100 52 80 42Z" fill="#1D5CE5"/>
+  <!-- Tent Door Opening -->
+  <path d="M80 62L60 116H100L80 62Z" fill="#0F1E3D"/>
+  <!-- Inner Warm Light -->
+  <path d="M80 72L68 116H92L80 72Z" fill="#1E3A8A"/>
+  <!-- Poles -->
+  <path d="M34 116C44 74 62 46 80 34C98 46 116 74 126 116" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Peg Lines -->
+  <line x1="24" y1="116" x2="16" y2="122" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="136" y1="116" x2="144" y2="122" stroke="#64748B" stroke-width="1.5"/>
+</svg>
