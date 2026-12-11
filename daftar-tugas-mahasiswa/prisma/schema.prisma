@@ -1,0 +1,17 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model Tugas {
+  id         Int      @id @default(autoincrement())
+  judul      String
+  mataKuliah String   @default("Praktikum Web")
+  selesai    Boolean  @default(false)
+  createdAt  DateTime @default(now())
+}
